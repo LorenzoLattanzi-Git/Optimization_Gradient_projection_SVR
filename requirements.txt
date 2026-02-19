@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+scipy
+cvxopt
+openpyxl
+jupyter
+notebook
